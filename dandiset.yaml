@@ -7,9 +7,43 @@ access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
 assetsSummary:
-  numberOfBytes: 0
-  numberOfFiles: 0
+  approach:
+  - name: electrophysiological approach
+    schemaKey: ApproachType
+  - name: behavioral approach
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: multi electrode extracellular electrophysiology recording technique
+    schemaKey: MeasurementTechniqueType
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  - name: signal filtering technique
+    schemaKey: MeasurementTechniqueType
+  - name: behavioral technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 642001004496
+  numberOfFiles: 20
+  numberOfSubjects: 2
   schemaKey: AssetsSummary
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_9544
+    name: Macaca mulatta - Rhesus monkey
+    schemaKey: SpeciesType
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_9548
+    name: Macaca radiata - Bonnet macaque
+    schemaKey: SpeciesType
+  variableMeasured:
+  - PupilTracking
+  - SpatialSeries
+  - ElectrodeGroup
+  - EyeTracking
+  - LFP
+  - BehavioralTimeSeries
+  - ElectricalSeries
 citation: Xiong, Yihan Sophy (2026) Global/Local Oddball project macaque monkey multi-area
   neurophysiology (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001838/draft
 contributor:
